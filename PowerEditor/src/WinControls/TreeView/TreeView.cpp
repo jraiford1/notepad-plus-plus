@@ -326,7 +326,7 @@ bool TreeView::setImageList(std::span<const int> imageIds, int imgSize)
 	const int dpiImgSize = DPIManagerV2::scale(imgSize, _hParent);
 
 	NppParameters& nppParam = NppParameters::getInstance();
-	const bool useStdIcons = nppParam.getNppGUI()._tbIconInfo._tbIconSet == TB_STANDARD;
+	const bool useStdIcons = isStandardIconSet(nppParam.getNppGUI()._tbIconInfo._tbIconSet);
 	const auto tvStyle = useStdIcons ? NppDarkMode::TreeViewStyle::classic : NppDarkMode::getTreeViewStyle();
 
 	if (_hImaLst != nullptr)
@@ -381,7 +381,7 @@ bool TreeView::setImageList(std::span<const int> imageIds, int imgSize)
 std::span<const int> TreeView::getImageIds(std::span<const int> stdIds, std::span<const int> darkIds, std::span<const int> lightIds)
 {
 	NppParameters& nppParam = NppParameters::getInstance();
-	const bool useStdIcons = nppParam.getNppGUI()._tbIconInfo._tbIconSet == TB_STANDARD;
+	const bool useStdIcons = isStandardIconSet(nppParam.getNppGUI()._tbIconInfo._tbIconSet);
 	if (useStdIcons)
 	{
 		return stdIds;
