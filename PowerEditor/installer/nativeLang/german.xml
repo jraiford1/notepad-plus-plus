@@ -14,7 +14,7 @@ Translation note:
 	or a copy at: http://www.should.keepfree.de/N++/german.xml.txt (rename to german.xml)
 -->
 <NotepadPlus>
-	<Native-Langue name="Deutsch" filename="german.xml" version="8.9.8"><!-- Datum: 19.10.2026, basiert auf english.xml 8.9.8 vom 19.10.2026 -->
+	<Native-Langue name="Deutsch" filename="german.xml" version="8.9.8"><!-- Datum: 27.11.2026, basiert auf english.xml 8.9.8 vom 24.11.2026 -->
 		<Menu>
 			<Main>
 				<!-- Main Menu Entries -->
@@ -1050,6 +1050,7 @@ Translation note:
 					<Item id="6245" name="Virtuellen Raum aktivieren"/>
 					<Item id="6214" name="Zeile Kopieren/Ausschneiden ohne Auswahl aktivieren"/>
 					<Item id="6266" name="Ausgewählten Text nicht per Drag &amp;&amp; Drop verschieben"/>
+					<Item id="6280" name="Zeilenumbruch standardmäßig für jedes Dokument aktivieren"/>
 					<Item id="6225" name="Benutzerdefinierte Farbe auf den gewählten Text im Vordergrund anwenden"/>
 					<Item id="6651" name="Anzeige der aktuellen Zeile"/>
 					<Item id="6652" name="Keine"/>
@@ -1657,6 +1658,7 @@ Aus Sicherheitsgründen bitte die geöffnete Datei 'shortcuts.xml' durchsehen. W
 			<SymlinkLoadingWarning title="Warnung: Laden von symbolischen Links kann zum Einfrieren führen" message="Das Aktivieren des Ladens symbolischer Links in 'Ordner als Arbeitsbereich' kann dazu führen, dass Notepad++ in eine Endlosschleife gerät und einfriert.
 Dies kann geschehen, wenn symbolische Links von Verzeichnissen auf übergeordnete Ordner verweisen oder zirkuläre Verweise bilden.
 Nur fortfahren, wenn man sich dieser Risiken bewusst ist."/>
+			<UnPin2Sort title="Frage zur Tab-Sortierung" message="Angeheftete Dateien können nicht sortiert werden. Sollen zuerst alle Dateien gelöst werden?"/>
 		</MessageBox>
 		<ClipboardHistory>
 			<PanelTitle name="Zwischenablage"/>
@@ -1797,6 +1799,7 @@ Suche in allen Dateien, exkludiere alle Verzeichnisse log oder logs rekursiv:
 *.* !+\log*"/><!-- HowToReproduce: Tip of mouse hovered on "Filters" label in "Find in Files" section of Find dialog. -->
 			<find-in-files-select-folder value="Wählen Sie ein Verzeichnis zum Durchsuchen"/><!-- HowToReproduce: Search > Find in Files > [...] -->
 			<find-in-files-dir-from-active-doc-tip value="Verzeichnisfeld auf Basis des aktiven Dokuments ausfüllen"/><!-- HowToReproduce: Search > Find in Files > [<<] -->
+			<find-highlight-mode-tip value="Alle Treffer der aktuellen Suche im aktiven Dokument schon während der Eingabe markieren"/>
 			<find-status-top-reached value="Suche: Dokumentenanfang wurde erreicht - erster Treffer von unten gefunden."/>
 			<find-status-end-reached value="Suche: Dokumentenende wurde erreicht - erster Treffer von oben gefunden."/>
 			<find-status-replaceinfiles-1-replaced value="Ersetzen in Dateien: 1 Treffer wurde ersetzt"/>

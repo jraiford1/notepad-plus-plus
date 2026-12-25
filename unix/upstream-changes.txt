@@ -10,4 +10,4 @@
 #     same way, and put the rebased commit here in place of the old one.
 #
 # <commit>                                  <branch>                    <change>
-0d2f85c10ad5cc97cec10569f272dd129202f91b    w33-standard-icons-large    "Standard icons: large" toolbar option
+0f4938e7ae9dc1cdbb33f308fbc5e8d6bf794c63    w33-standard-icons-large    "Standard icons: large" toolbar option

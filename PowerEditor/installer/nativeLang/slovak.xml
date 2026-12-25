@@ -3,7 +3,7 @@
 	Slovak localization for Notepad++
 -->
 <NotepadPlus>
-	<Native-Langue name="Slovenčina" filename="slovak.xml" version="8.9.8">
+	<Native-Langue name="Slovenčina" filename="slovak.xml" version="8.9.9">
 		<Menu>
 			<Main>
 				<!-- Main Menu Entries -->
@@ -1038,6 +1038,7 @@
 					<Item id="6245" name="Povoliť virtuálny priestor"/>
 					<Item id="6214" name="Povoliť Kopírovať/Vystrihnúť riadok bez označenia"/>
 					<Item id="6266" name="Zakázať presúvanie vybraného textu"/>
+					<Item id="6280" name="Povoliť zalamovanie riadkov predvolene pre každý dokument"/>
 					<Item id="6225" name="Použiť na vybraný text vlastnú farbu popredia"/>
 					<Item id="6651" name="Indikátor aktuálneho riadku"/>
 					<Item id="6652" name="Žiadny"/>
@@ -1645,6 +1646,7 @@ Z bezpečnostných dôvodov skontrolujte otvorený súbor shortcuts.xml. Ak je o
 			<SymlinkLoadingWarning title="Upozornenie: Načítavanie symbolických odkazov môže spôsobiť zamrznutie systému" message="Povolenie načítavania symbolických odkazov v režime Priečinok ako pracovný priestor môže spôsobiť, že sa Notepad++zacyklí a zamrzne.
 K tomu môže dôjsť, ak sa symbolické odkazy na priečinky smerujú do nadradených priečinkov alebo vytvárajú cyklické odkazy.
 Pokračujte len vtedy, ak rozumiete rizikám."/>
+			<UnPin2Sort title="Otázka na zoradenie kariet" message="Pripnuté súbory nie je možné zoradiť. Najprv odopnúť všetky pripnuté súbory?"/>
 		</MessageBox>
 		<ClipboardHistory>
 			<PanelTitle name="História schránky"/>
@@ -1785,6 +1787,7 @@ Hľadať vo všetkých súboroch okrem všetkých priečinkov log alebo logs rek
 *.* !+\log*"/><!-- HowToReproduce: Tip of mouse hovered on "Filters" label in "Find in Files" section of Find dialog. -->
 			<find-in-files-select-folder value="Vyberte priečinok, v ktorom chcete hľadať"/><!-- HowToReproduce: Search > Find in Files > [...] -->
 			<find-in-files-dir-from-active-doc-tip value="Vyplniť pole Priečinok z aktívneho dokumentu"/><!-- HowToReproduce: Search > Find in Files > [<<] -->
+			<find-highlight-mode-tip value="Počas zadávania textu zvýrazniť všetky výsledky aktuálneho vyhľadávania v aktívnom dokumente"/>
 			<find-status-top-reached value="Hľadať: Dosiahnutý začiatok dokumentu, nájdený prvý výskyt zdola."/>
 			<find-status-end-reached value="Hľadať: Dosiahnutý koniec dokumentu, nájdený prvý výskyt zhora."/>
 			<find-status-replaceinfiles-1-replaced value="Nahradiť v súboroch: Bol nahradený 1 výskyt hľadaného výrazu."/>

@@ -27,7 +27,6 @@
 #include <vector>
 
 #include "Common.h"
-#include "ContextMenu.h"
 #include "CustomFileDialog.h"
 #include "Notepad_plus_msgs.h"
 #include "NppDarkMode.h"
@@ -436,8 +435,8 @@ intptr_t CALLBACK RunDlg::run_dlgProc(UINT message, WPARAM wParam, LPARAM lParam
 							::InsertMenu(hRunMenu, posBase - 1, MF_BYPOSITION, static_cast<unsigned int>(-1), 0);
 						
 						theUserCmds.push_back(uc);
-						runMenu.push_back(MenuItemUnit(cmdID, string2wstring(uc.getName(), CP_UTF8)));
-						::InsertMenu(hRunMenu, posBase + nbTopLevelItem, MF_BYPOSITION, cmdID, string2wstring(uc.toMenuItemString(), CP_UTF8).c_str());
+						runMenu.emplace_back(cmdID, uc.getName());
+						::InsertMenu(hRunMenu, posBase + nbTopLevelItem, MF_BYPOSITION, cmdID, uc.toMenuItemString().c_str());
 
                         if (nbTopLevelItem == 0)
                         {

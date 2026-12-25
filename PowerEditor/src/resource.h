@@ -19,14 +19,14 @@
 
 //************ Notepad++ version **************************
 
-#define NOTEPAD_PLUS_VERSION L"Notepad++ v8.9.9"
+#define NOTEPAD_PLUS_VERSION L"Notepad++ v8.9.9.1"
 
 // should be X.Y : ie. if VERSION_DIGITALVALUE == 4, 7, 1, 0 , then X = 4, Y = 71
 // ex : #define VERSION_VALUE L"5.63\0"
-#define VERSION_INTERNAL_VALUE L"8.99\0"
+#define VERSION_INTERNAL_VALUE L"8.991\0"
 
-#define VERSION_PRODUCT_VALUE L"8.9.9.0\0"
-#define VERSION_DIGITALVALUE 8, 9, 9, 0
+#define VERSION_PRODUCT_VALUE L"8.9.9.1\0"
+#define VERSION_DIGITALVALUE 8, 9, 9, 1
 
 //**********************************************************
 
@@ -815,7 +815,10 @@
 	#define NPPM_INTERNAL_INVISIBLECHARSINFINDWHAT      (NOTEPADPLUS_USER_INTERNAL + 112)
 	#define NPPM_INTERNAL_DISABLESELECTEDTEXTDRAGDROP   (NOTEPADPLUS_USER_INTERNAL + 113)
 	#define NPPM_INTERNAL_INCSEARCHBARPOSITION          (NOTEPADPLUS_USER_INTERNAL + 114)
-	#define NPPM_INTERNAL_TOOLBARSTANDARDLARGE          (NOTEPADPLUS_USER_INTERNAL + 115)
+	#define NPPM_INTERNAL_SAVESETTINGS                  (NOTEPADPLUS_USER_INTERNAL + 115) // This message is used to save settings, and the wParam is used to specify which settings to save. The lParam is not used.
+		#define SAVESETTINGS_PREFERENCES                0x01
+		#define SAVESETTINGS_UDL                        0x02
+	#define NPPM_INTERNAL_TOOLBARSTANDARDLARGE          (NOTEPADPLUS_USER_INTERNAL + 116)
 
 
 // See Notepad_plus_msgs.h

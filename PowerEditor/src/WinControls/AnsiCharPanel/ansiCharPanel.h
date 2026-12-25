@@ -65,4 +65,6 @@ private:
 	AsciiListView _listView;
 
 	using DockingDlgInterface::init;
+
+	void onDpiChanged(UINT prevDpi) override;
 };
